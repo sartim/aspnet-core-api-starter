@@ -1,4 +1,4 @@
-﻿# Build stage
+# Build stage
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /source
 
@@ -13,7 +13,7 @@ WORKDIR /source/AspNetCoreApiStarter
 RUN dotnet build -c Release -o /app
 
 # Runtime stage
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 WORKDIR /app
 
 # Apply base-image security updates before shipping the application layer.
